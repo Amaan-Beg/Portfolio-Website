@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amaan Beg — Computer Science Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Amaan Beg, Computer Science Engineering student — projects, skills, and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<!-- Background schematic grid -->
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="grid-glow" aria-hidden="true"></div>
+ 
+<!-- ===== NAV ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">AB</span>
+      <span class="brand-text">Amaan<span class="brand-dot">.</span>Beg</span>
+    </a>
+ 
+    <nav class="main-nav" id="main-nav">
+      <a href="#about" class="nav-link"><span class="nav-index">01</span>About</a>
+      <a href="#skills" class="nav-link"><span class="nav-index">02</span>Skills</a>
+      <a href="#projects" class="nav-link"><span class="nav-index">03</span>Projects</a>
+      <a href="#experience" class="nav-link"><span class="nav-index">04</span>Experience</a>
+      <a href="#contact" class="nav-link"><span class="nav-index">05</span>Contact</a>
+    </nav>
+ 
+    <div class="header-actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle day and night mode" aria-pressed="false">
+        <span class="toggle-track">
+          <span class="toggle-icon sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="14" height="14"><circle cx="12" cy="12" r="5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.2" y1="4.2" x2="5.6" y2="5.6"/><line x1="18.4" y1="18.4" x2="19.8" y2="19.8"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.2" y1="19.8" x2="5.6" y2="18.4"/><line x1="18.4" y1="5.6" x2="19.8" y2="4.2"/></g></svg>
+          </span>
+          <span class="toggle-icon moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="13" height="13"><path fill="currentColor" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+          <span class="toggle-thumb"></span>
+        </span>
+      </button>
+ 
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+ 
+<!-- ===== MOBILE NAV DRAWER ===== -->
+<div class="mobile-drawer" id="mobile-drawer">
+  <a href="#about" class="mobile-link"><span class="nav-index">01</span>About</a>
+  <a href="#skills" class="mobile-link"><span class="nav-index">02</span>Skills</a>
+  <a href="#projects" class="mobile-link"><span class="nav-index">03</span>Projects</a>
+  <a href="#experience" class="mobile-link"><span class="nav-index">04</span>Experience</a>
+  <a href="#contact" class="mobile-link"><span class="nav-index">05</span>Contact</a>
+</div>
+ 
+<main id="top">
+ 
+  <!-- ===== HERO / TITLE BLOCK ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span>COMPUTER SCIENCE ENGINEERING · CLASS OF 2027</p>
+        <h1 class="hero-title">
+          Building experiences<br>
+          people enjoy, <span class="accent-underline">powered by data</span><br>
+          and crafted with code.
+        </h1>
+        <p class="hero-sub">
+          Hi, I'm Amaan, a Data Analyst and Frontend Developer with a passion for creating impactful digital solutions.
+            I combine analytical thinking with clean, responsive UI design to build applications that deliver value.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+ 
+      <div class="hero-panel" aria-hidden="true">
+        <div class="titleblock">
+          <div class="tb-row tb-head">
+            <span>DRAWING NO.</span>
+            <span>AB-2026-001</span>
+          </div>
+          <div class="tb-grid">
+            <div class="tb-cell"><span class="tb-label">Name</span><span class="tb-value">Amaan Beg</span></div>
+            <div class="tb-cell"><span class="tb-label">Discipline</span><span class="tb-value">Computer Science Eng.</span></div>
+            <div class="tb-cell"><span class="tb-label">Institute</span><span class="tb-value">SRMU Lucknow</span></div>
+            <div class="tb-cell"><span class="tb-label">Scale</span><span class="tb-value">1 : 1</span></div>
+            <div class="tb-cell"><span class="tb-label">Status</span><span class="tb-value status-live">In Progress</span></div>
+            <div class="tb-cell"><span class="tb-label">Rev.</span><span class="tb-value">01</span></div>
+          </div>
+          <div class="tb-row tb-foot">
+            <span></span>
+            <span id="live-clock">--:--:--</span>
+          </div>
+        </div>
+        <svg class="tb-schematic" viewBox="0 0 300 200" aria-hidden="true">
+          <circle cx="150" cy="100" r="55" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="150" cy="100" r="30" fill="none" stroke="currentColor" stroke-width="1"/>
+          <line x1="150" y1="10" x2="150" y2="190" stroke="currentColor" stroke-width="0.6" stroke-dasharray="4 3"/>
+          <line x1="10" y1="100" x2="290" y2="100" stroke="currentColor" stroke-width="0.6" stroke-dasharray="4 3"/>
+          <circle cx="150" cy="100" r="3" fill="currentColor"/>
+          <path d="M150 45 L156 55 L144 55 Z" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+      <span></span>
+    </a>
+  </section>
+ 
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="section-inner">
+      <p class="section-eyebrow"><span class="nav-index">01</span>About</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Building products that people enjoy and data can improve.</h2>
+          <p>
+            I'm a final-year Computer Science Engineering undergraduate with a focus on Data Analytics and Frontend Development. I enjoy solving problems where user
+             experience meets data-driven decision-making, because great software isn't just functional—it's
+              intuitive, measurable, and built with purpose.
+          </p>
+          <p>
+            Outside the classroom, I build responsive web applications, analyze datasets to uncover meaningful insights, and continuously sharpen my skills through real-world projects.
+             Whether I'm designing a clean interface or creating an interactive dashboard, 
+             I enjoy turning ideas into solutions that people can actually use..
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">6.4</span>
+              <span class="stat-label">CGPA / 10</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">1</span>
+              <span class="stat-label">Internships</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-side">
+          <div class="side-card">
+            <h3>Education</h3>
+            <div class="side-item">
+              <span class="side-year">2023 — 2027</span>
+              <span class="side-title">B.Tech, Computer Science Engineering</span>
+              <span class="side-sub">Shri Ramswaroop Memorial University, Lucknow</span>
+            </div>
+            <div class="side-item">
+              <span class="side-year">2020 — 2023</span>
+              <span class="side-title">Higher Secondary, PCM</span>
+              <span class="side-sub">Lucknow Public School</span>
+            </div>
+          </div>
+          <div class="side-card">
+            <h3>Certifications</h3>
+            <ul class="cert-list">
+              <li>Certificate of Participation in Smart India Hackathon 2025 (SRMU)</li>
+              <li>Certificate of Completition of Data Analytics Course 2025 (CodeWithHarry)</li>
+              <li>Certificate of Internship in Web Development 2024 (Apex Byte)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section section-alt">
+    <div class="section-inner">
+      <p class="section-eyebrow"><span class="nav-index">02</span>Skills</p>
+      <h2 class="section-title">Toolstack, calibrated by use.</h2>
+ 
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Data Analytics</h3>
+          <ul class="skill-bars">
+            <li><span class="skill-name">Data Cleaning</span><span class="bar"><i style="--lvl:92%"></i></span></li>
+            <li><span class="skill-name">Data Visualization</span><span class="bar"><i style="--lvl:85%"></i></span></li>
+            <li><span class="skill-name">Statistical Analysis</span><span class="bar"><i style="--lvl:78%"></i></span></li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Tools</h3>
+          <ul class="skill-bars">
+            <li><span class="skill-name">Power BI</span><span class="bar"><i style="--lvl:80%"></i></span></li>
+            <li><span class="skill-name">Excel</span><span class="bar"><i style="--lvl:75%"></i></span></li>
+            <li><span class="skill-name">Jupyter Notebook</span><span class="bar"><i style="--lvl:65%"></i></span></li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Development</h3>
+          <ul class="skill-bars">
+            <li><span class="skill-name">HTML</span><span class="bar"><i style="--lvl:75%"></i></span></li>
+            <li><span class="skill-name">CSS</span><span class="bar"><i style="--lvl:68%"></i></span></li>
+            <li><span class="skill-name">JavaScript  </span><span class="bar"><i style="--lvl:55%"></i></span></li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Programming</h3>
+          <ul class="skill-bars">
+            <li><span class="skill-name">Python</span><span class="bar"><i style="--lvl:81%"></i></span></li>
+            <li><span class="skill-name">C++</span><span class="bar"><i style="--lvl:68%"></i></span></li>
+            <li><span class="skill-name">C</span><span class="bar"><i style="--lvl:76%"></i></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <p class="section-eyebrow"><span class="nav-index">03</span>Projects</p>
+      <h2 class="section-title">Selected work.</h2>
+ 
+      <div class="project-list">
+ 
+        <article class="project-card">
+          <div class="project-visual" aria-hidden="true">
+            <svg viewBox="0 0 200 140"><rect x="20" y="80" width="160" height="14" fill="none" stroke="currentColor"/><circle cx="45" cy="110" r="16" fill="none" stroke="currentColor"/><circle cx="155" cy="110" r="16" fill="none" stroke="currentColor"/><path d="M40 80 L60 30 L140 30 L160 80" fill="none" stroke="currentColor"/></svg>
+          </div>
+          <div class="project-info">
+            <div class="project-head">
+              <h3>RAG Based AI Teaching Assistant</h3>
+              <span class="project-tag">Data Science</span>
+            </div>
+            <p>Built an AI-powered teaching assistant using Retrieval-Augmented Generation (RAG) to provide
+                accurate, context aware answers from study materials. <br>Integrated Python, OpenAI API, GPT-5 (LLM), and Whisper for speech-to-text interaction</p>
+            <ul class="project-meta">
+              <li>Artificial Intelligence</li><li>Machine learning</li><li>Team of 5</li>
+            </ul>
+            <a href="#" class="project-link">Case study →</a>
+          </div>
+        </article>
+ 
+        <article class="project-card">
+          <div class="project-visual" aria-hidden="true">
+            <svg viewBox="0 0 200 140"><rect x="30" y="20" width="140" height="100" rx="4" fill="none" stroke="currentColor"/><line x1="30" y1="55" x2="170" y2="55" stroke="currentColor"/><line x1="70" y1="55" x2="70" y2="120" stroke="currentColor"/><line x1="130" y1="55" x2="130" y2="120" stroke="currentColor"/><circle cx="100" cy="35" r="6" fill="currentColor"/></svg>
+          </div>
+          <div class="project-info">
+            <div class="project-head">
+              <h3>Data Analytics Dashboard</h3>
+              <span class="project-tag">Data Analytics</span>
+            </div>
+            <p>Built an Arduino-controlled dual-axis solar tracker with LDR feedback and a worm-gear actuator, improving panel yield by 22% over a fixed mount in field testing.</p>
+            <ul class="project-meta">
+              <li>Data cleaning</li><li>Python</li><li>Visulization</li>
+            </ul>
+            <a href="#" class="project-link">Case study →</a>
+          </div>
+        </article>
+ 
+        <article class="project-card">
+          <div class="project-visual" aria-hidden="true">
+            <svg viewBox="0 0 200 140"><path d="M20 120 Q 60 20 100 70 T 180 30" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="120" r="3" fill="currentColor"/><circle cx="180" cy="30" r="3" fill="currentColor"/></svg>
+          </div>
+          <div class="project-info">
+            <div class="project-head">
+              <h3>Built and Deploy Apple Website</h3>
+              <span class="project-tag">Frontend Development</span>
+            </div>
+            <p>Used generative topology optimization in ANSYS to redesign a CPU heat sink, reducing thermal resistance by 18% at equal material mass versus a stock extruded-fin design.</p>
+            <ul class="project-meta">
+              <li>Three.js</li><li>GSAP</li><li>Animation</li>
+            </ul>
+            <a href="#" class="project-link">Case study →</a>
+          </div>
+        </article>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section section-alt">
+    <div class="section-inner">
+      <p class="section-eyebrow"><span class="nav-index">04</span>Experience</p>
+      <h2 class="section-title">Where I've worked.</h2>
+ 
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Aug 2024 — Oct 2024</span>
+            <h3>Web Development Intern — Apex Byte</h3>
+            <p>Developed responsive websites, boosting user engagement by 30%. <br>
+                Gained hands-on experience with HTML, CSS, JavaScript technologies &amp;
+                  with Agile methodologies and project management.</p>
+          </div>
+        </div>
+        <!--<div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Dec 2024 — Jan 2025</span>
+            <h3>CAD Intern — Local Fabrication Startup</h3>
+            <p>Modeled and detailed 40+ sheet-metal parts for a custom conveyor line, cutting design-to-fab turnaround time by roughly a third.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023 — Present</span>
+            <h3>Drivetrain Lead — SAE Baja Team</h3>
+            <p>Own drivetrain design, procurement, and dyno testing for the college's annual Baja SAE India entry.</p>
+          </div>
+        </div>-->
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <div class="section-inner">
+      <p class="section-eyebrow"><span class="nav-index">05</span>Contact</p>
+      <h2 class="section-title">Let's talk about a project, role, or idea.</h2>
+ 
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-lead">
+            Open to internships, co-op roles, and collaboration on Data Analytics and Frontend projects.
+            I usually reply within a day.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:aarav.mehta@example.com">amaancse90@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+911234567890">+91 79856 44197</a>
+            </li>
+            <li>
+              <span class="contact-label">Location</span>
+              <span>Lucknow, Uttar Pradesh, India</span>
+            </li>
+          </ul>
+          <div class="social-row">
+            <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
+            <a href="#" class="social-link" aria-label="Resume">Resume ↓</a>
+          </div>
+        </div>
+ 
+        <form id="contact-form"
+      action="https://formspree.io/f/mlgyzbqe"
+      method="POST" class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your full name" required>
+            <span class="form-error" data-for="cf-name"></span>
+          </div>
+          <div class="form-row">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+            <span class="form-error" data-for="cf-email"></span>
+          </div>
+          <div class="form-row">
+            <label for="cf-subject">Subject</label>
+            <input type="text" id="cf-subject" name="subject" placeholder="What's this about?" required>
+            <span class="form-error" data-for="cf-subject"></span>
+          </div>
+          <div class="form-row">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="Tell me a bit more..." required></textarea>
+            <span class="form-error" data-for="cf-message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <span class="btn-label">Send Message</span>
+          </button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+ 
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <p>© <span id="year"></span> Amaan Beg. Built with HTML, CSS &amp; JS.</p>
+      <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑ Top</button>
+    </div>
+  </footer>
+ 
+</main>
+ 
+<script src="script.js"></script>
+</body>
+</html>
